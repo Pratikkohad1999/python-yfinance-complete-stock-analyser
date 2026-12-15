@@ -254,8 +254,8 @@ Reading the Reliance Industries chart like an analyst:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+[git clone https://github.com/Pratikkohad1999/python-yfinance-complete-stock-analyser.git]
+cd <python-yfinance-complete-stock-analyser>
 
 # 2. (Optional) create a virtual environment
 python -m venv venv
