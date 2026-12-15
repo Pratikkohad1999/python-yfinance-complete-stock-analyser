@@ -16,7 +16,7 @@ An interactive, command-line style stock analysis tool built in a Jupyter/Colab 
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
 
-![Executive Overview](Output.png)
+![Executive Overview](Stock-price-analyzer/Output.png)
 
 </div>
 
@@ -219,7 +219,7 @@ Any failure (wrong ticker, no internet, bad date format) shows a friendly messag
 
 **Input:** `RELIANCE.NS` | **Date range:** `2021-02-23` to `2021-10-23`
 
-!\[Stock Analyzer Output](images/output.png)
+!\[Stock-price-analyzer Output](images/output.png)
 
 \---
 
