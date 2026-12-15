@@ -1,8 +1,9 @@
+<div align="center">
 # 📈 Complete Stock Price Analyzer (Python)
 
 An interactive, command-line style stock analysis tool built in a Jupyter/Colab notebook. Enter any stock ticker, pick a date range, and instantly get **live price details** plus a **trend chart with 7-day and 30-day moving averages**.
 
-> 🗓️ Project:  | 🛠️ Tools:
+ 🛠️ 
 >
 > ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![yfinance](https://img.shields.io/badge/yfinance-6001D2?style=for-the-badge&logo=yahoo&logoColor=white)
@@ -12,6 +13,9 @@ An interactive, command-line style stock analysis tool built in a Jupyter/Colab 
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
 \---
+
+
+</div>
 
 ## 📌 Table of Contents
 
