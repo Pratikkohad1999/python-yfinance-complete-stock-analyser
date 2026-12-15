@@ -219,7 +219,7 @@ Any failure (wrong ticker, no internet, bad date format) shows a friendly messag
 
 **Input:** `RELIANCE.NS` | **Date range:** `2021-02-23` to `2021-10-23`
 
-!\[Stock-price-analyzer Output](images/output.png)
+!\[Stock-price-analyzer Output](Stock-price-analyzer/output.png)
 
 \---
 
