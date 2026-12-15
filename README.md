@@ -16,7 +16,7 @@ An interactive, command-line style stock analysis tool built in a Jupyter/Colab 
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
 
-![Executive Overview](Stock-price-analyzer/Output.png)
+![Executive Overview](Stock-price-analyzer/output.png)  
 
 </div>
 
