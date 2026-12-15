@@ -2,7 +2,7 @@
 
 # 📈 Complete Stock Price Analyzer (Python)
 
-### *"Less Scrolling, More Living."* 🌱
+### *"Enter a symbol. Pick a date range. See the trend."* ✨🚀📊
 
 An interactive, command-line style stock analysis tool built in a Jupyter/Colab notebook. Enter any stock ticker, pick a date range, and instantly get **live price details** plus a **trend chart with 7-day and 30-day moving averages**.
 
